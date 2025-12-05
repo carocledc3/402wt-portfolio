@@ -1,30 +1,83 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Carlos Romeo Portfolio Website Subset</title>
     <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
-    <section id="welcome-section">
-        <h1>Romeo's Mini-Portfolio</h1>
-        <a href="github.com/carocledc3/" target="_blank" id="profile-link"></a>
-    </section>
-    <section id="projects">
-        <h1>Projects</h1>
-        <a href="">
-            <div class="project-tile"></div>
-        </a>
-        <a href="">
-            <div class="project-tile"></div>
-        </a><a href="">
-            <div class="project-tile"></div>
-        </a>
-    </section>
     <nav id="navbar">
-        <a target="_blank" href="#welcome-section">Welcome Section</a>
-        <a target="_blank" href="#projects">Projects</a>
+            <img id="logo" src="./assets/disksymbol.svg">
+            <span>Carlos Romeo</span>
+            <span> · </span>
+            <a href="#welcome-section">[Welcome Section]</a>
+        <a href="#projects">[Projects]</a>
+        
     </nav>
+    <main>
+        <section id="welcome-section">
+            
+            <h1 id="title">Romeo's Mini-Portfolio</h1>
+            <p>Hi! I am Carlos Romeo Del Castillo, in section 2H of course CIT14 (Web Technologies) in the University of the Cordilleras. This portfolio page has been built in ninety minutes as a submission for that course.</p>
+            <p>My Github page is <a href="github.com/carocledc3/" target="_blank" id="profile-link">[here]</a>, and the source code for this webpage is <a target="_blank" href="https://github.com/carocledc3/402wt-portfolio">[here]</a>.</p>
+            
+        </section>
+        <section id="projects">
+            <h1>Projects</h1>
+            <div class="projects-container">
+                <a href="https://carocledc3.github.io/305cf-portfolio">
+                <div class="project-tile">
+                    <img src="./assets/305cf-portfolio.png" alt="" class="project-image">
+                    <div class="proj-desc">
+                        <span class="projtitle">305CF/CC1 Portfolio Website</span>
+                        <p class="proj-desc">A more expanded portfolio website I did as my final project in my Computing
+                            Fundamentals course in the University of the Cordilleras. Will be updated.</p>
+                    </div>
+                </div>
+            </a>
+            <a href="https://402wt-bozotribute.vercel.app">
+                <div class="project-tile">
+                    <img src="./assets/bozotribute.png" alt="" class="project-image">
+                    <div class="proj-desc">
+                        <span class="projtitle">402WT/CIT14 Tribute Website</span>
+                        <p class="proj-desc">A simple static webpage in dedication to the late Ferdinand Marcos Sr., who
+                            still owes $5 billion to the Filipino people, as part of my Web Technologies course in the University of the Cordilleras.</p>
+                    </div>
+                </div>
+            </a>
+            <a href="https://github.com/carocledc3/romeostyle">
+                <div class="project-tile">
+                    <img src="./assets/romeostyle.png" alt="" class="project-image">
+                    <div class="proj-desc">
+                        <span class="projtitle">Romeostyle</span>
+                        <p class="proj-desc">A <a href="https://github.com/typst/typst/"><code>typst</code></a> template
+                            that I wrote for my personal school documents. Features include document colour-coding,
+                            multiple heading styles, a and numerous settings adjustable through flags. Documentation
+                            WIP.</p>
+                    </div>
+                </div>
+            </a>
+            <a href="https://github.com/carocledc3/romeoscheduler">
+                <div class="project-tile">
+                    <img src="./assets/romeoscheduler.png" alt="" class="project-image">
+                    <div class="proj-desc">
+                        <span class="projtitle">UC Schedule Graphic Creator</span>
+                        <p class="proj-desc">A <a href="https://github.com/typst/typst/"><code>typst</code>-based
+                            Schedule Graphic maker that takes in a YAML configuration file and outputs a Schedule
+                            Graphic in PDF/PNG/SVG format. Documentation WIP.</p>
+                    </div>
+                </div>
+            </a>
+            </div>
+            
+
+        </section>
+    </main>
+
+
 </body>
+
 </html>
