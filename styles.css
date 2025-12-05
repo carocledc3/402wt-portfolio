@@ -1,0 +1,26 @@
+:root {
+    font-family: system-ui;
+    color: #363a4f;
+}
+
+html {
+    background: linear-gradient(white, #f9c5d4);
+    background-attachment: fixed;
+}
+
+body {
+    margin: 0px;
+}
+
+#navbar {
+    position: sticky;
+    left: 0px;
+    top: 0px;
+}
+
+@media (min-width: 768px) {
+    #navbar {
+        margin-left: auto;
+        padding-right: 1em;
+    }
+}
